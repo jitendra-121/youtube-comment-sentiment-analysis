@@ -38,8 +38,8 @@ A comprehensive machine learning project that analyzes the sentiment of YouTube 
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/yt-comment-sentiment-analysis.git
-cd yt-comment-sentiment-analysis
+git clone git@github.com:jitendra-121/youtube-comment-sentiment-analysis.git
+cd youtube-comment-sentiment-analysis
 ```
 
 2. **Create and activate virtual environment**
